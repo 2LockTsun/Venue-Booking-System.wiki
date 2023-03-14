@@ -1,1 +1,5 @@
-Make sure you have installed the following to make sure the project is prepare to run.
+> **Make sure you have installed the following to make sure the project is prepare to run.**
+
+# Nodejs
+
+# Docker
