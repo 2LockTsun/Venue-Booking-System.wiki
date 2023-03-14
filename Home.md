@@ -6,11 +6,6 @@ It is also the SBA for HKDSE.<br/>
 This project isn't open for contribution.<br/>
 Feel free to take reference if you woould like to do so.<br/>
 
-## Installation
-
-## Links
-[Nextjs](https://beta.nextjs.org/docs)<br/>
-[Wiki](https://github.com/2LockTsun/Classroom-Booking-System/wiki)<br/>
-[Material UI](https://mui.com/)<br/>
-
-## Help
+## Table of Content
+[Home]()
+[Environment]()
