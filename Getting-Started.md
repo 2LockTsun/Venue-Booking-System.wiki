@@ -2,4 +2,13 @@
 
 # Nodejs
 
+### prisma
+
+### npm
+```bash
+npm install
+
+```
+
 # Docker
+> It will support Docker in the near future
