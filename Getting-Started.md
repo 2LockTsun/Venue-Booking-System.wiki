@@ -11,6 +11,7 @@ npm install
 npm run build
 npm run start
 ```
+Then open the website http://localhost:3000/ in your browser.
 
 # Docker
 > It will support Docker in the near future
