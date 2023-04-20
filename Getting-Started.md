@@ -8,6 +8,7 @@
 ```bash
 cd src
 npm install
+npm install --save-dev
 npm run build
 npm run start
 ```
