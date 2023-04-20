@@ -2,13 +2,22 @@
 
 # Node.js
 
-### prisma
+## Environment
+
+### Node.js
+Make sure you have installed [node.js with npm](https://nodejs.org/en/) before you start to use this project.
+
+### 
+
+## Server
 
 ### npm
 ```bash
 cd src
 npm install
 npm install --save-dev
+npx prisma db push
+npx prisma generate
 npm run build
 npm run start
 ```
